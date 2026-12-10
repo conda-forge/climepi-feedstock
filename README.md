@@ -5,7 +5,7 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/climepi-feedsto
 
 Home: https://github.com/idm-oxford/climate-epidemics
 
-Package license: GPL-3.0-or-later
+Package license: GPL-3.0-only
 
 Summary: Combining climate data and epidemiological models
 
