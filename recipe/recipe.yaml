@@ -82,5 +82,6 @@ about:
   documentation: https://climate-epidemics.readthedocs.io/en/latest/
 
 extra:
+  feedstock-name: climepi
   recipe-maintainers:
     - will-s-hart
