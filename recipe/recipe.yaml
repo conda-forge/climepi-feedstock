@@ -1,6 +1,6 @@
 context:
   name: climepi
-  version: "0.7.0"
+  version: "0.8.0"
   python_min: '3.12'
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/idm-oxford/climate-epidemics/archive/v${{ version }}.tar.gz
-  sha256: db75d517eb6e039da247bfe638619b838d1254f6623f62570140d9db7c20f334
+  sha256: 7918e2b46d060ec0a15fa61adbea9b091e3bfb650136dde545c29e8286206738
 
 build:
   number: 0
