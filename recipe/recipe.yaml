@@ -26,6 +26,7 @@ requirements:
     - python >=${{ python_min }}
     - arviz-base
     - bottleneck
+    - cryptography
     - dask
     - datashader
     - flox
